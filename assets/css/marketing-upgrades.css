@@ -13,3 +13,81 @@ html{scroll-behavior:smooth;scroll-padding-top:90px}body{font-family:'Work Sans'
 @media(max-width:991px){.mobile-menu-toggle{display:inline-flex;align-items:center;justify-content:center;margin-left:auto;background:var(--it-ink);border-radius:12px;padding:11px 14px}.header-lower .outer-box{position:relative;gap:12px}#primary-navigation{display:none!important;position:absolute;z-index:1000;top:calc(100% + 12px);left:0;right:0;background:#fff;padding:12px 18px;border:1px solid var(--it-line);border-radius:16px;box-shadow:0 18px 38px rgba(0,0,0,.16)}#primary-navigation.is-open{display:block!important}#primary-navigation .navigation{display:flex;flex-direction:column;align-items:stretch;gap:0;margin:0;padding:0}#primary-navigation .navigation li{padding:8px 4px;border-bottom:1px solid #edf0f3}#primary-navigation .navigation li:last-child{border:0}.header-cta-group{display:none}.service-paths{grid-template-columns:1fr}.it-rate-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.carousel-caption-custom{left:4%;right:4%;max-width:760px}.main-menu{display:block!important}}
 @media(max-width:767px){body{padding-bottom:62px}.carousel{min-height:540px;height:72vh}.carousel-caption-custom{padding:16px}.carousel-text{font-size:clamp(34px,9vw,48px);letter-spacing:-1.2px}.carousel-subtext{font-size:16px}.hero-highlights{gap:8px}.hero-tag{font-size:11px;padding:8px 10px}.service-path-card{padding:24px}.it-rate-overview{padding:58px 0}.it-rate-grid{gap:11px}.it-rate-card{padding:18px 15px;min-height:260px}.it-rate-card h3{font-size:17px}.it-rate-price{font-size:27px}.fare-calc-badge{align-items:flex-start;flex-direction:column}.btn-action-group>*{width:100%;text-align:center}.oneway-hero{padding:70px 0 60px}}
 @media(max-width:420px){.it-rate-grid{grid-template-columns:1fr}.it-rate-card{min-height:0}.it-rate-detail{min-height:0}.logo-box .brand-title{font-size:18px}.logo-box .brand-sub{font-size:10px}}
+
+
+/* ===== ILAIYANILA TAXI | RED / BLACK / WHITE / GRAPHITE PREMIUM THEME ===== */
+:root{
+ --it-ink:#17191d;--it-navy:#090a0c;--it-gold:#e11d2e;--it-gold-deep:#b91020;
+ --it-muted:#666b73;--it-paper:#f3f4f6;--it-line:#e1e3e6;--it-green:#159653;
+ --it-radius:18px;--it-shadow:0 18px 48px rgba(12,14,18,.10);
+}
+body{color:#202226;background:#fff}
+.main-header{background:rgba(10,11,13,.97);border-bottom:1px solid rgba(255,255,255,.10);box-shadow:0 8px 28px rgba(0,0,0,.20)}
+.header-lower{padding:15px 0}
+.logo-box .brand-icon{background:#e11d2e;color:#fff;box-shadow:0 8px 20px rgba(225,29,46,.28)}
+.logo-box .brand-title{color:#fff;letter-spacing:.4px}
+.logo-box .brand-sub{color:#c3c6cb}
+.main-menu .navigation>li>a{color:#e5e6e8}
+.main-menu .navigation>li>a:hover,.main-menu .navigation>li.current>a{color:#ff4655}
+.btn-header-call{background:#e11d2e;color:#fff;box-shadow:0 8px 22px rgba(225,29,46,.25)}
+.btn-header-call:hover{background:#b91020;color:#fff}
+.mobile-menu-toggle{background:#e11d2e!important;color:#fff!important;border:0}
+#primary-navigation{background:#111316!important;border-color:#34373c!important}
+#primary-navigation .navigation li{border-color:#292c31!important}
+#primary-navigation .navigation>li>a{color:#f4f4f5}
+.carousel{background:#08090b}
+.carousel:after{background:linear-gradient(90deg,rgba(5,6,8,.94) 0%,rgba(8,9,12,.78) 48%,rgba(8,9,12,.22) 100%)}
+.carousel-text{color:#fff}
+.carousel-text:after{content:"";display:block;width:76px;height:5px;background:#e11d2e;border-radius:5px;margin-top:22px}
+.hero-tag{background:rgba(12,13,16,.58);border-color:rgba(255,255,255,.24);color:#fff}
+.hero-tag i,.hero-tag .text-warning{color:#ff4655!important}
+.service-path-card{border-color:#e4e5e7;background:#fff}
+.service-path-card h2{color:#17191d}
+.service-path-card-dark{background:linear-gradient(135deg,#17191d 0%,#08090b 100%);border-color:#25272b}
+.service-path-card-dark h2,.service-path-card-dark p,.service-path-card-dark .service-path-kicker{color:#fff}
+.service-path-kicker,.it-section-heading>span,.sec-title h6{color:#d7192d!important}
+.service-path-link,.it-rate-card>a{color:#d7192d}
+.service-path-link:hover,.it-rate-card>a:hover{color:#9e0d1b}
+.it-rate-overview{background:linear-gradient(180deg,#f0f1f3 0%,#fff 100%)}
+.it-section-heading h2,.sec-title h2{color:#17191d}
+.it-rate-card{border-color:#e1e3e6;background:#fff}
+.it-rate-card.it-rate-featured{border:1px solid #e11d2e;box-shadow:0 13px 35px rgba(225,29,46,.10)}
+.it-rate-icon{background:#fff0f1;color:#d7192d}
+.it-rate-price{color:#d7192d}
+.it-rate-price small,.it-rate-detail,.it-section-heading p{color:#666b73}
+.it-rate-note i{color:#d7192d}
+.bookingform-details{border-top-color:#e11d2e!important}
+.booking-header h2{color:#17191d}
+.booking-header h2 i{color:#e11d2e!important}
+.tab-btn.active,.tab-btn:hover{background:#17191d;border-color:#17191d;color:#fff}
+.bookingform-details .form-control:focus{border-color:#e11d2e;box-shadow:0 0 0 3px rgba(225,29,46,.12)}
+.bookingform-details label i{color:#d7192d!important}
+.fare-calc-badge{background:#f1f2f4;border-color:#e1e3e6}
+#estimatedFareDisplay{color:#d7192d!important}
+.btn-call,.mobile-btn-call{background:#17191d!important;color:#fff!important}
+.btn-call:hover,.mobile-btn-call:hover{background:#303238!important}
+.btn-whatsapp,.mobile-btn-whatsapp{background:#159653!important;color:#fff!important}
+.fleet-card{border-color:#e1e3e6}
+.fleet-badge{background:#e11d2e;color:#fff}
+.fleet-title{color:#17191d}
+.fleet-spec-item i,.fleet-price-row span:last-child{color:#d7192d!important}
+.fleet-price-box{background:#f2f3f5;border-color:#e3e5e8}
+.oneway-hero{background:linear-gradient(112deg,rgba(7,8,10,.97),rgba(35,37,42,.83)),url('../images/gallery/banner1.jpg') center/cover}
+.oneway-benefits article>i{color:#e11d2e}
+.oneway-cta-panel{background:linear-gradient(135deg,#202226,#090a0c);border-top:5px solid #e11d2e}
+.footer{background:#090a0c;color:#d9dadd;border-top:5px solid #e11d2e}
+.footer a{color:#ff5663}
+.footer a:hover{color:#fff}
+.footer-bottom{border-color:rgba(255,255,255,.15)}
+.mobile-bottom-bar{background:#090a0c!important;border-top:1px solid #303238}
+.mobile-bottom-bar a{color:#fff}
+.mobile-bottom-bar a:first-child{background:#159653}
+.mobile-bottom-bar a:last-child{background:#e11d2e}
+::selection{background:#e11d2e;color:#fff}
+@media(max-width:991px){
+ #primary-navigation{background:#111316!important}
+ #primary-navigation .navigation>li>a{color:#fff!important}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}
+}
