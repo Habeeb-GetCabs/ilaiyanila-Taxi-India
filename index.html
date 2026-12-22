@@ -359,7 +359,7 @@
         <div class="fleet-price-box">
           <div class="fleet-price-row"><span>Daily Rent:</span><strong>₹3,500 / Day</strong></div>
           <div class="fleet-price-row"><span>Running Charge:</span><strong>₹20 / KM</strong></div>
-          <div class="fleet-price-row text-muted font-size-12 mt-1"><span>Tempo Traveller day-rental basis. Confirm trip duration and final quote with our team.</span></div>
+          <div class="fleet-price-row text-muted font-size-12 mt-1"><span>Day rental basis · No driver bata.</span></div>
         </div>
 
         <a href="https://wa.me/918754825035?text=Hello%20Ilayanila%20Taxi,%20I%20want%20to%20book%20Tempo%20Traveller" target="_blank" class="btn btn-whatsapp w-100 py-2">
@@ -798,7 +798,7 @@ function SumDistance() {
         if (distInput > 0) {
             const runningCharge = distInput * 20;
             const totalFare = 3500 + runningCharge;
-            display.innerText = `Estimated one-day hire: ₹3,500 + ₹${Math.round(runningCharge).toLocaleString('en-IN')} running charge (${Math.round(distInput)} KM × ₹20) = ₹${Math.round(totalFare).toLocaleString('en-IN')}. Driver bata / extra days, if applicable, to be confirmed.`;
+            display.innerText = `Estimated one-day hire: ₹3,500 + ₹${Math.round(runningCharge).toLocaleString('en-IN')} running charge (${Math.round(distInput)} KM × ₹20) = ₹${Math.round(totalFare).toLocaleString('en-IN')}. No driver bata.`;
         } else {
             display.innerText = 'Tempo Traveller: ₹3,500 per day + ₹20 per KM running charge. Enter route to estimate one-day hire.';
         }
