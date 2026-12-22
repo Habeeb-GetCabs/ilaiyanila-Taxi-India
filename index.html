@@ -155,10 +155,10 @@
 <div class="col-lg-3 col-md-6 form-group mb-3">
   <label class="font-weight-bold mb-1"><i class="fa-solid fa-car text-warning"></i> Select Vehicle</label>
   <select id="vehicleSelect" class="form-control font-weight-bold" onchange="SumDistance();">
-    <option value="Sedan">Sedan (Etios / Dzire) - ₹14/km</option>
-    <option value="SUV">SUV 6+1 (Ertiga / Marazzo) - ₹19/km</option>
-    <option value="Innova">Innova 7+1 / Crysta - ₹20/km</option>
-    <option value="Tempo">Tempo Traveller (12+1) - ₹25/km</option>
+    <option value="Sedan">Sedan (Etios / Dzire) - ₹17/km one way / ₹16/km round trip</option>
+    <option value="SUV">SUV 6+1 (Ertiga / Marazzo) - ₹17/km one way / ₹16/km round trip</option>
+    <option value="Innova">Innova 7+1 / Crysta - ₹17/km one way / ₹16/km round trip</option>
+    <option value="Tempo">Tempo Traveller (12+1) - ₹17/km one way / ₹16/km round trip</option>
   </select>
 </div>
 
@@ -232,14 +232,14 @@
         <div class="fleet-price-box">
           <div class="fleet-price-row">
             <span>One Way Drop Rate:</span>
-            <span>₹14 / KM</span>
+            <span>₹16 / KM</span>
           </div>
           <div class="fleet-price-row">
             <span>Round Trip Rate:</span>
-            <span>₹13 / KM</span>
+            <span>₹16 / KM</span>
           </div>
           <div class="fleet-price-row text-muted font-size-12 mt-1">
-            <span>Min Capping: 130 KM (One Way) | Driver Bata: ₹400/Day</span>
+            <span>Minimum 130 KM (One Way) | Driver Bata: ₹500</span>
           </div>
         </div>
 
@@ -269,14 +269,14 @@
         <div class="fleet-price-box">
           <div class="fleet-price-row">
             <span>One Way Drop Rate:</span>
-            <span>₹19 / KM</span>
+            <span>₹17 / KM</span>
           </div>
           <div class="fleet-price-row">
             <span>Round Trip Rate:</span>
             <span>₹17 / KM</span>
           </div>
           <div class="fleet-price-row text-muted font-size-12 mt-1">
-            <span>Min Capping: 130 KM (One Way) | Driver Bata: ₹400/Day</span>
+            <span>Minimum 130 KM (One Way) | Driver Bata: ₹500</span>
           </div>
         </div>
 
@@ -306,14 +306,14 @@
         <div class="fleet-price-box">
           <div class="fleet-price-row">
             <span>One Way Drop Rate:</span>
-            <span>₹20 / KM</span>
+            <span>₹17 / KM</span>
           </div>
           <div class="fleet-price-row">
             <span>Round Trip Rate:</span>
-            <span>₹18 / KM</span>
+            <span>₹16 / KM</span>
           </div>
           <div class="fleet-price-row text-muted font-size-12 mt-1">
-            <span>Min Capping: 130 KM (One Way) | Driver Bata: ₹500/Day</span>
+            <span>Minimum 130 KM (One Way) | Driver Bata: ₹500</span>
           </div>
         </div>
 
@@ -343,20 +343,38 @@
         <div class="fleet-price-box">
           <div class="fleet-price-row">
             <span>One Way Drop Rate:</span>
-            <span>₹25 / KM</span>
+            <span>₹17 / KM</span>
           </div>
           <div class="fleet-price-row">
             <span>Round Trip Rate:</span>
-            <span>₹22 / KM</span>
+            <span>₹16 / KM</span>
           </div>
           <div class="fleet-price-row text-muted font-size-12 mt-1">
-            <span>Min Capping: 250 KM | Driver Bata: ₹600/Day</span>
+            <span>Minimum 130 KM (One Way) | Driver Bata: ₹500</span>
           </div>
         </div>
 
         <a href="https://wa.me/918754825035?text=Hello%20Ilayanila%20Taxi,%20I%20want%20to%20book%20Tempo%20Traveller" target="_blank" class="btn btn-whatsapp w-100 py-2">
           <i class="fa-brands fa-whatsapp"></i> Book Tempo Traveller
         </a>
+      </div>
+    </div>
+  </div>
+  <div class="row mt-4">
+    <div class="col-md-6 mb-3">
+      <div class="fleet-price-box h-100 p-3">
+        <h3 class="h5 font-weight-bold">Hourly Rental</h3>
+        <div class="fleet-price-row"><span>Package (1 hour)</span><strong>₹375</strong></div>
+        <div class="fleet-price-row"><span>Included distance</span><strong>10 KM</strong></div>
+        <div class="fleet-price-row"><span>Beyond 10 KM within the hour</span><strong>₹20 / KM</strong></div>
+      </div>
+    </div>
+    <div class="col-md-6 mb-3">
+      <div class="fleet-price-box h-100 p-3">
+        <h3 class="h5 font-weight-bold">Day Rental</h3>
+        <div class="fleet-price-row"><span>Base package</span><strong>₹2,000</strong></div>
+        <div class="fleet-price-row"><span>Running charge</span><strong>₹12 / KM</strong></div>
+        <div class="fleet-price-row"><span>Package coverage</span><strong>12 Hours</strong></div>
       </div>
     </div>
   </div>
@@ -753,24 +771,11 @@ function switchTripType(twoWay, btnElement) {
 }
 
 function getPerKmRate(vehicle) {
-    if (isTwoWay) {
-        if (vehicle === 'Sedan') return 13;
-        if (vehicle === 'SUV') return 17;
-        if (vehicle === 'Innova') return 18;
-        if (vehicle === 'Tempo') return 22;
-    } else {
-        if (vehicle === 'Sedan') return 14;
-        if (vehicle === 'SUV') return 19;
-        if (vehicle === 'Innova') return 20;
-        if (vehicle === 'Tempo') return 25;
-    }
-    return 14;
+    return isTwoWay ? 16 : 17;
 }
 
 function getDriverBata(vehicle) {
-    if (vehicle === 'Innova') return 500;
-    if (vehicle === 'Tempo') return 600;
-    return 400;
+    return 500;
 }
 
 function SumDistance() {
@@ -780,8 +785,9 @@ function SumDistance() {
     const driverBata = getDriverBata(vehicle);
 
     if (distInput > 0) {
-        let totalFare = (distInput * ratePerKm) + driverBata;
-        document.getElementById('estimatedFareDisplay').innerText = `Estimated Fare: ₹${Math.round(totalFare).toLocaleString('en-IN')} (${ratePerKm}/km + ₹${driverBata} Bata)`;
+        const billableDistance = isTwoWay ? distInput : Math.max(distInput, 130);
+        let totalFare = (billableDistance * ratePerKm) + driverBata;
+        document.getElementById('estimatedFareDisplay').innerText = `Estimated Fare: ₹${Math.round(totalFare).toLocaleString('en-IN')} (${ratePerKm}/km × ${Math.round(billableDistance)} KM + ₹${driverBata} driver bata)`;
     } else {
         document.getElementById('estimatedFareDisplay').innerText = `Estimated Fare: ₹0 (${ratePerKm}/km)`;
     }
