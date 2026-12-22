@@ -168,7 +168,7 @@
 
 <div class="col-lg-3 col-md-6 form-group mb-3">
   <label class="font-weight-bold mb-1"><i class="fa-solid fa-car text-warning"></i> Select Vehicle</label>
-  <select id="vehicleSelect" class="form-control font-weight-bold" onchange="SumDistance();">
+  <select id="vehicleSelect" class="form-control font-weight-bold" onchange="calculateDistanceOSM();">
     <option value="Sedan">Sedan (Etios / Dzire) — ₹17/km</option>
     <option value="SUV">SUV (Ertiga / Marazzo) — ₹19/km</option>
     <option value="Innova">Innova 7+1 — ₹21/km</option>
@@ -900,10 +900,13 @@ function calculateDistanceOSM() {
     const c = 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
     let distance = R * c * 1.25;
 
-    if (isTwoWay && distance < 250) {
-        distance = 250;
-    } else if (!isTwoWay && distance < 130) {
-        distance = 130;
+    const selectedVehicle = document.getElementById('vehicleSelect').value;
+    if (selectedVehicle !== 'Tempo') {
+        if (isTwoWay && distance < 250) {
+            distance = 250;
+        } else if (!isTwoWay && distance < 130) {
+            distance = 130;
+        }
     }
 
     document.getElementById('distance').innerText = `Distance: ${distance.toFixed(1)} KM`;
